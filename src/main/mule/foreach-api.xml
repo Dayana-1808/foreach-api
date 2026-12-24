@@ -23,6 +23,7 @@ payload.attributes.fileName]]></ee:set-payload>
 		<logger level="INFO" doc:name="Logger" doc:id="169da4b6-26b8-4e3c-8fd1-cdcda341b8a5" message="#[payload]"/>
 		<foreach doc:name="For Each" doc:id="79d99ccf-be4e-4087-852c-560023e73015" >
 			<file:read doc:name="Read" doc:id="5dda1374-838c-4d35-a965-0dbfef9da76f" path='#["C:/Users/Dayana Bindu/OneDrive/Desktop/Mule Connectors/input1/" ++ payload]'/>
+			<logger level="INFO" doc:name="Logger" doc:id="9b14b014-1a66-4709-bc64-f5cb0d837522" />
 		</foreach>
 	</flow>
 </mule>
